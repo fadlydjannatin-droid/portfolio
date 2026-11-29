@@ -1,6 +1,16 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta
+      name="description"
+      content="Fadly, web designer and developer. I build responsive websites for small businesses with HTML, CSS, and JavaScript."
+    />
+    <meta property="og:title" content="Fadly | Web Designer" />
+    <meta
+      property="og:description"
+      content="Responsive websites for small businesses, with ordering through WhatsApp."
+    />
+    <meta property="og:type" content="website" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Fadly | Web Designer</title>
@@ -30,11 +40,19 @@
           <a href="#contact">Contact</a>
         </div>
         <div class="nav-actions">
-          <button class="theme-toggle" onclick="toggleDarkMode()">
+          <button
+            class="theme-toggle"
+            onclick="toggleDarkMode()"
+            aria-label="Toggle dark mode"
+          >
             <i class="fas fa-moon" id="theme-icon"></i>
           </button>
 
-          <button class="hamburger" onclick="toggleMenu()">
+          <button
+            class="hamburger"
+            onclick="toggleMenu()"
+            aria-label="Open menu"
+          >
             <i class="fas fa-bars"></i>
           </button>
         </div>
