@@ -17,6 +17,15 @@ const projects = [
     github: "https://github.com/fadlydjannatin-droid/Profile-Card",
     image: "screenshots/profilecard.png",
   },
+  {
+    id: 3,
+    name: "Laundry Fast & Clean",
+    desc: "Laundry Fast & Clean landing page with a shopping cart, menu filter, dark mode, and WhatsApp checkout.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    live: "https://laundry-fast-clean.vercel.app",
+    github: "https://github.com/fadlydjannatin-droid/laundry-fast-clean",
+    image: "screenshots/laundry.png",
+  },
 ];
 
 function renderProjects() {
