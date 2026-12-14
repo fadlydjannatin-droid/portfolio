@@ -2,7 +2,7 @@ const projects = [
   {
     id: 1,
     name: "Kopi Senja",
-    desc: "Coffee shop landing page with a shopping cart, menu filter, dark mode, and WhatsApp checkout.",
+    desc: "Coffee shop site with menu search, size options, cart, order form, dark mode, and WhatsApp checkout.",
     tech: ["HTML", "CSS", "JavaScript"],
     live: "https://kopi-senja-pearl.vercel.app",
     github: "https://github.com/fadlydjannatin-droid/kopi-senja",
@@ -20,7 +20,7 @@ const projects = [
   {
     id: 3,
     name: "Laundry Fast & Clean",
-    desc: "Laundry Fast & Clean landing page with a shopping cart, menu filter, dark mode, and WhatsApp checkout.",
+    desc: "Laundry service landing page with a live price calculator, Fast Wash express option, and WhatsApp ordering.",
     tech: ["HTML", "CSS", "JavaScript"],
     live: "https://laundry-fast-clean.vercel.app",
     github: "https://github.com/fadlydjannatin-droid/laundry-fast-clean",
