@@ -35,7 +35,7 @@ function renderProjects() {
   projects.forEach(function (project) {
     grid.innerHTML += `
       <div class="project-card">
-        <img src="${project.image}" alt="${project.name}" />
+        <img src="${project.image}" alt="Screenshot of ${project.name}" />
         <h3>${project.name}</h3>
         <p>${project.desc}</p>
         <div class="tags">
