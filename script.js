@@ -26,6 +26,15 @@ const projects = [
     github: "https://github.com/fadlydjannatin-droid/laundry-fast-clean",
     image: "screenshots/laundry.png",
   },
+  {
+    id: 4,
+    name: "Kopi Senja POS",
+    desc: "Cashier app for a coffee shop: pick drinks and sizes, calculate total and change, and review today's sales and past transactions, all saved in the browser.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    live: "https://kopi-senja-pos-omega.vercel.app/",
+    github: "https://github.com/fadlydjannatin-droid/kopi-senja-pos",
+    image: "screenshots/kopi-senja-pos.png",
+  },
 ];
 
 function renderProjects() {
